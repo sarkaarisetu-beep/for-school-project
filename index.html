@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Management Quiz Challenge</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- ================= START SCREEN ================= -->
+
+    <section id="startScreen">
+
+        <div class="start-card">
+
+            <div class="logo">
+                ♻️
+            </div>
+
+            <h1>
+                Waste Management
+                <br>
+                Quiz Challenge
+            </h1>
+
+            <h3>
+                Computational Thinking &
+                Mathematics
+            </h3>
+
+            <p>
+
+                This educational quiz assesses waste segregation,
+                computational thinking and mathematical reasoning
+                through ten interactive questions.
+
+            </p>
+
+            <button id="startBtn">
+                <i class="fa-solid fa-play"></i>
+                Start Quiz
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= QUIZ SCREEN ================= -->
+
+    <section id="quizScreen" class="hide">
+
+        <!-- Header -->
+
+        <header>
+
+            <div class="title">
+
+                <i class="fa-solid fa-recycle"></i>
+
+                Waste Management Assessment
+
+            </div>
+
+            <div class="scoreBox">
+
+                <i class="fa-solid fa-star"></i>
+
+                Score :
+                <span id="score">
+                    0
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- Progress -->
+
+        <div class="progress-container">
+
+            <div class="progress-text">
+
+                <span id="questionNumber">
+                    Question 1
+                </span>
+
+                <span>
+                    10 Questions
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progressFill"></div>
+
+            </div>
+
+        </div>
+
+        <!-- Question Card -->
+
+        <div class="quiz-card">
+
+            <!-- Image -->
+
+            <div class="image-area">
+
+                <img id="questionImage"
+                    src=""
+                    alt="Question Image">
+
+            </div>
+
+            <!-- Question -->
+
+            <div class="question-area">
+
+                <h2 id="questionText">
+
+                    Question Comes Here
+
+                </h2>
+
+            </div>
+
+            <!-- Options -->
+
+            <div id="options" class="options">
+
+                <!-- JavaScript -->
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="button-row">
+
+                <button id="submitBtn">
+
+                    Submit Answer
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CORRECT POPUP ================= -->
+
+    <div id="correctPopup" class="popup hide">
+
+        <div class="popup-card success">
+
+            <div class="popup-icon">
+
+                🎉
+
+            </div>
+
+            <h2>
+
+                Congratulations!
+
+            </h2>
+
+            <p>
+
+                Correct Answer
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ================= WRONG POPUP ================= -->
+
+    <div id="wrongPopup" class="popup hide">
+
+        <div class="popup-card wrong">
+
+            <div class="popup-icon">
+
+                ❌
+
+            </div>
+
+            <h2>
+
+                Try Again!
+
+            </h2>
+
+            <p>
+
+                Please attempt the question once more.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ================= CONFETTI ================= -->
+
+    <div id="confettiContainer">
+
+    </div>
+
+    <!-- ================= RESULT ================= -->
+
+    <section id="resultScreen" class="hide">
+
+        <div class="result-card">
+
+            <div class="medal">
+
+                🏆
+
+            </div>
+
+            <h1>
+
+                Quiz Completed
+
+            </h1>
+
+            <h2>
+
+                Congratulations!
+
+            </h2>
+
+            <p>
+
+                Final Score
+
+            </p>
+
+            <div id="finalScore">
+
+                10 / 10
+
+            </div>
+
+            <div id="remark">
+
+                Excellent
+
+            </div>
+
+            <button onclick="restartQuiz()">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Play Again
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= BIN IMAGES PRELOAD ================= -->
+
+    <div class="preload">
+
+        <img src="images/green-bin.png">
+
+        <img src="images/blue-bin.png">
+
+        <img src="images/red-bin.png">
+
+        <img src="images/yellow-bin.png">
+
+        <img src="images/ewaste-bin.png">
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
